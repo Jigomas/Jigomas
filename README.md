@@ -17,7 +17,7 @@
   
 # My CV
   
-[File - click to expand](https://github.com/Jigomas/Jigomas/blob/main/Резюме_Буланов_Тимофей.pdf)
+[File - click to expand](./Timofei_Bulanov_CV.pdf)
 
 # ⚡ About Me:
 🛡️ LLM security: attacks on models (jailbreaks, prompt injections) and their automated evaluation, built on a systems programming foundation  
@@ -113,7 +113,7 @@
 
 # Моё резюме
   
-[Файл](https://github.com/Jigomas/Jigomas/blob/main/CV.pdf)
+[Файл](./Timofei_Bulanov_CV.pdf)
 
 # ⚡ Обо мне:
 🛡️ Безопасность LLM: атаки на модели (джейлбрейки, промпт-инъекции) и их автоматическая оценка; фундамент в системном программировании  
